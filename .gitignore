@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # -*- mode: gitignore; -*-
 *~
 \#*\#
@@ -50,6 +51,8 @@ flycheck_*.el
 # undo-tree
 *.~undo-tree~
 
+=======
+>>>>>>> 91b457bc9b8440f947d1f30368905bfb3dc181bc
 # Prerequisites
 *.d
 
@@ -104,4 +107,8 @@ Mkfile.old
 dkms.conf
 
 # debug information files
+<<<<<<< HEAD
 *.dwo
+=======
+*.dwo
+>>>>>>> 91b457bc9b8440f947d1f30368905bfb3dc181bc
